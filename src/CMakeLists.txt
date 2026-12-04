@@ -1,4 +1,4 @@
-find_package( Boost COMPONENTS system filesystem regex)
+find_package( Boost COMPONENTS filesystem regex)
 rock_library(lib_config
     SOURCES
         Bundle.cpp
@@ -16,7 +16,7 @@ rock_library(lib_config
         typelib
         base-logging
     DEPS
-        Boost::system Boost::filesystem Boost::regex
+        Boost::filesystem Boost::regex
     )
 
 rock_executable(rock-bundle rock-bundle.cpp
